@@ -1,12 +1,15 @@
 Make a directory here
 
 [Where to buy various parts](Parts)
+[All about bumpers](Bumpers)
+[Learning how to code](Coding)
+[How to make buttons](Buttons)
+[How to run an FRC team from beginning to end](Events of a Complete FRC Season)
 
-All about bumpers
-Learning how to code
-How to make buttons
-What needs to happen every year
 etc.
+
 etc.
+
+
 
 
